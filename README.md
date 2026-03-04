@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi, I'm Chidera! 👋 
+### Junior Web Developer from Nigeria
 
-<!--
-**CHIDERAWEB/CHIDERAWEB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on building my portfolio.
+- 🌱 I’m currently learning JavaScript and React.
+- 💬 Ask me about HTML, CSS, and Web3.
+- 📫 How to reach me: [chiderawebtech@gmail.com]
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack:
+![HTML5](https://img.shields.io) 
+![CSS3](https://img.shields.io) 
+![JavaScript](https://img.shields.io)
